@@ -1,0 +1,38 @@
+{
+  "variantName": "tabs-cards",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-06-22T06:37:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "wide",
+    "purpose": "feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "tab labels + tab panels each containing a 3-column grid of article cards",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category/activity browsers",
+      "tabbed switchers showing card grids per tab",
+      "content discovery sections"
+    ],
+    "notSuitableFor": [
+      "simple single-pane content",
+      "FAQ-style expandable lists (use accordion)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T06:37:00.000Z"
+  }
+}

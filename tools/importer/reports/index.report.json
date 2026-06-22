@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/",
+  "path": "index",
+  "timestamp": "2026-06-22T06:50:01.830Z",
+  "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+  "template": "homepage",
+  "blocks": [
+    "hero-full",
+    "columns-feature",
+    "tabs-cards",
+    "ticker-marquee",
+    "accordion-faq",
+    "cards-steps",
+    "columns-gallery",
+    "columns-gallery",
+    "cta-banner"
+  ]
+}

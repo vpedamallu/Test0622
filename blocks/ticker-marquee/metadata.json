@@ -1,0 +1,38 @@
+{
+  "variantName": "ticker-marquee",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-06-22T06:37:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "ticker",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "list of short text items rendered as an infinite scrolling marquee separated by middots",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "scrolling activity / keyword strips",
+      "animated marquee dividers between sections",
+      "decorative looping text bands"
+    ],
+    "notSuitableFor": [
+      "long-form readable content",
+      "interactive or clickable item lists"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T06:37:00.000Z"
+  }
+}

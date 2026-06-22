@@ -1,0 +1,38 @@
+{
+  "variantName": "cta-banner",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-06-22T06:37:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-adventures.com/",
+    "originPage": "WKND Adventures homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "accent",
+    "density": "spacious",
+    "purpose": "cta",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "centered heading + paragraph + 2 centered CTAs",
+    "buttonCount": 2,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "centered call-to-action banners",
+      "accent-coloured closing CTAs",
+      "mid/end-of-page conversion prompts"
+    ],
+    "notSuitableFor": [
+      "full-bleed background-image heroes (use hero-full)",
+      "side-by-side feature layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-22T06:37:00.000Z"
+  }
+}

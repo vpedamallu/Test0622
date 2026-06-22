@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://wknd-adventures.com/"
+      ],
+      "representativeUrl": "https://wknd-adventures.com/",
+      "coverageGaps": [],
+      "description": "WKND Adventures homepage with hero, featured story, activity tabs, ticker strip, intro text, FAQ accordion, how-we-work steps, field-notes gallery, and CTA section",
+      "blocks": [
+        {
+          "name": "hero-full",
+          "instances": [
+            "#main-content > section.hero-section.hero-section--full"
+          ]
+        },
+        {
+          "name": "columns-feature",
+          "instances": [
+            "#main-content > section.section.secondary-section:nth-of-type(2) > div.container"
+          ]
+        },
+        {
+          "name": "tabs-cards",
+          "instances": [
+            "#main-content > section.section:nth-of-type(3) div.tab-container"
+          ]
+        },
+        {
+          "name": "ticker-marquee",
+          "instances": [
+            "#main-content > div.ticker-strip"
+          ]
+        },
+        {
+          "name": "accordion-faq",
+          "instances": [
+            "#main-content > section.section:nth-of-type(5) div.faq-list"
+          ]
+        },
+        {
+          "name": "cards-steps",
+          "instances": [
+            "#main-content > section.section.secondary-section:nth-of-type(6) div.editorial-index"
+          ]
+        },
+        {
+          "name": "columns-gallery",
+          "instances": [
+            "#main-content > section.section.inverse-section:nth-of-type(7) div.grid-images",
+            "#main-content > section.section.inverse-section:nth-of-type(7) > div.container > div.utility-margin-top-lg"
+          ]
+        },
+        {
+          "name": "cta-banner",
+          "instances": [
+            "#main-content > section.section.accent-section"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "rc2",
+          "name": "hero",
+          "selector": "#main-content > section.hero-section.hero-section--full",
+          "style": null,
+          "blocks": [
+            "hero-full"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc3",
+          "name": "featured-story",
+          "selector": "#main-content > section.section.secondary-section:nth-of-type(2)",
+          "style": "secondary",
+          "blocks": [
+            "columns-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc4",
+          "name": "activity-tabs",
+          "selector": "#main-content > section.section:nth-of-type(3)",
+          "style": "light",
+          "blocks": [
+            "tabs-cards"
+          ],
+          "defaultContent": [
+            "#main-content > section.section:nth-of-type(3) div.section-heading"
+          ]
+        },
+        {
+          "id": "rc5",
+          "name": "ticker-strip",
+          "selector": "#main-content > div.ticker-strip",
+          "style": null,
+          "blocks": [
+            "ticker-marquee"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc6",
+          "name": "intro-text",
+          "selector": "#main-content > section.section.inverse-section:nth-of-type(4)",
+          "style": "inverse",
+          "blocks": [],
+          "defaultContent": [
+            "#main-content > section.section.inverse-section:nth-of-type(4) > div.container"
+          ]
+        },
+        {
+          "id": "rc7",
+          "name": "faq-accordion",
+          "selector": "#main-content > section.section:nth-of-type(5)",
+          "style": "light",
+          "blocks": [
+            "accordion-faq"
+          ],
+          "defaultContent": [
+            "#main-content > section.section:nth-of-type(5) div.section-heading"
+          ]
+        },
+        {
+          "id": "rc8",
+          "name": "how-we-work",
+          "selector": "#main-content > section.section.secondary-section:nth-of-type(6)",
+          "style": "secondary",
+          "blocks": [
+            "cards-steps"
+          ],
+          "defaultContent": [
+            "#main-content > section.section.secondary-section:nth-of-type(6) div.section-heading"
+          ]
+        },
+        {
+          "id": "rc9",
+          "name": "field-notes-gallery",
+          "selector": "#main-content > section.section.inverse-section:nth-of-type(7)",
+          "style": "inverse",
+          "blocks": [
+            "columns-gallery"
+          ],
+          "defaultContent": [
+            "#main-content > section.section.inverse-section:nth-of-type(7) div.section-heading"
+          ]
+        },
+        {
+          "id": "rc10",
+          "name": "cta",
+          "selector": "#main-content > section.section.accent-section",
+          "style": "accent",
+          "blocks": [
+            "cta-banner"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

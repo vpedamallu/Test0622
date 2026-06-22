@@ -1,0 +1,43 @@
+.ticker-marquee {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.ticker-marquee-track {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  min-width: 100%;
+  gap: 1ch;
+  padding: 12px 0;
+  animation: ticker-marquee-scroll 30s linear infinite;
+}
+
+.ticker-marquee-item {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ticker-marquee-sep {
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-marquee-track {
+    animation: none;
+  }
+}
+
+@keyframes ticker-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
