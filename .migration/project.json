@@ -1,0 +1,11 @@
+{
+  "sites": {
+    "test0622": {
+      "previewOrg": "vpedamallu",
+      "previewSite": "test0622",
+      "contentHostUrl": "https://content.da.live/vpedamallu/test0622/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  },
+  "type": "da"
+}
